@@ -1,4 +1,5 @@
 
+const sampleBtn = document.getElementById('add-sample');
 const eventForm = document.getElementById('event-form');
 const eventList = document.getElementById('event-list');
 const keyDisplay = document.getElementById('key-display');
@@ -36,7 +37,9 @@ function createEventCard(title, date, category, desc) {
 
     eventList.appendChild(card);
 }
-
+sampleBtn.addEventListener('click', () => {
+    createEventCard('Sample Event', '2024-12-31', 'Holiday', 'This is a sample event description.');
+});
 
 clearBtn.addEventListener('click', () => {
     eventList.innerHTML = '';
