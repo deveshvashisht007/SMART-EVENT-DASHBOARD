@@ -29,7 +29,6 @@ function createEventCard(title, date, category, desc) {
         <span class="badge">${category}</span>
         <p>${desc}</p>
     `;
-
     
     card.querySelector('.delete-btn').addEventListener('click', () => {
         card.remove();
